@@ -58,9 +58,9 @@ int main() {
 
     assert(compareVectors(primeFactors(10), vector<int>{2, 5}));
 
-    assert(compareVectors(primeFactors(12), vector<int>{2, 2, 3}));
+    assert(compareVectors(primeFactors(763), vector<int>{7, 109}));
     
-    assert(compareVectors(primeFactors(15), vector<int>{3, 5}));
+    assert(compareVectors(primeFactors(879), vector<int>{3, 293}));
 
     int n;
 
